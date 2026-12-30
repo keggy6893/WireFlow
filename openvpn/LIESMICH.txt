@@ -1,0 +1,13 @@
+Quelltext zu den Programmen, die WireFlow mitbringt oder nachlädt
+Source code for the programs shipped with or fetched by WireFlow
+
+openvpn-2.6.24-arm.gz, -aarch64.gz, -mips.gz
+  OpenVPN 2.6.24, GPL-2.0 (GPL-2.0.txt), geändert am / modified on 2026-12-30: openvpn.patch (ohne libcap-ng / without libcap-ng)
+  LZO 2.10, GPL-2.0: lzo2_2.10.orig.tar.gz (unverändert / unmodified)
+  LZ4 1.10.0, BSD-2: lz4-1.10.0.tar.xz (unverändert / unmodified)
+  OpenSSL 3.5.10, Apache-2.0: https://github.com/openssl/openssl, Commit 938b2b47eb2a7c2d12fd0f23aa14b560249883ca (unverändert / unmodified)
+  Bauen / build: sh bauen.sh ORDNER
+
+wg (nur in den Paketen für VTI und Dreambox / only in the packages for VTI and Dreambox)
+  wireguard-tools, GPL-2.0: wireguard-tools-ba8556ce45c2.tar.xz (unverändert / unmodified)
+  Bauen / build: sh wg.sh
